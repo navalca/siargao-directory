@@ -1,0 +1,255 @@
+.hero {
+  background: var(--ocean-dark);
+  color: white;
+  padding: 6rem 0 4rem;
+  position: relative;
+  overflow: hidden;
+}
+
+.hero::before {
+  content: '';
+  position: absolute;
+  inset: 0;
+  background: radial-gradient(ellipse at 70% 50%, rgba(10,110,110,0.4) 0%, transparent 70%);
+  pointer-events: none;
+}
+
+.heroInner {
+  position: relative;
+  z-index: 1;
+}
+
+.heroBadge {
+  margin-bottom: 1.5rem;
+}
+
+.heroTitle {
+  font-size: clamp(2.5rem, 5vw, 4rem);
+  font-weight: 600;
+  color: white;
+  line-height: 1.1;
+  margin-bottom: 1.25rem;
+}
+
+.heroTitle em {
+  font-style: italic;
+  color: rgba(255,255,255,0.7);
+}
+
+.heroSub {
+  font-size: 17px;
+  color: rgba(255,255,255,0.75);
+  max-width: 500px;
+  line-height: 1.7;
+  margin-bottom: 2rem;
+}
+
+.heroActions {
+  display: flex;
+  gap: 1rem;
+  flex-wrap: wrap;
+}
+
+.heroWave {
+  height: 3px;
+  background: linear-gradient(90deg, transparent, rgba(255,255,255,0.15), transparent);
+  margin-top: 4rem;
+}
+
+.trustBar {
+  background: var(--sand);
+  padding: 2.5rem 0;
+}
+
+.trustGrid {
+  display: grid;
+  grid-template-columns: repeat(3, 1fr);
+  gap: 2rem;
+}
+
+.trustItem {
+  display: flex;
+  align-items: flex-start;
+  gap: 1rem;
+}
+
+.trustIcon {
+  font-size: 20px;
+  color: var(--ocean);
+  font-weight: 700;
+  flex-shrink: 0;
+  margin-top: 2px;
+}
+
+.trustItem strong {
+  display: block;
+  font-size: 14px;
+  font-weight: 500;
+  margin-bottom: 3px;
+  color: var(--text);
+}
+
+.trustItem p {
+  font-size: 13px;
+  color: var(--text-muted);
+  line-height: 1.5;
+}
+
+.categories {
+  padding: 5rem 0;
+}
+
+.sectionTitle {
+  font-size: 2rem;
+  margin-bottom: 0.5rem;
+  color: var(--text);
+}
+
+.sectionSub {
+  font-size: 16px;
+  color: var(--text-muted);
+  margin-bottom: 2.5rem;
+}
+
+.categoryGrid {
+  display: grid;
+  grid-template-columns: 1fr 1fr;
+  gap: 1.5rem;
+}
+
+.categoryCard {
+  border: 1.5px solid var(--border);
+  border-radius: var(--radius);
+  padding: 2rem;
+  transition: border-color 0.2s, box-shadow 0.2s;
+  background: white;
+  display: block;
+}
+
+.categoryCard:hover {
+  border-color: var(--ocean);
+  box-shadow: 0 4px 16px rgba(10, 110, 110, 0.1);
+}
+
+.categoryEmoji {
+  font-size: 36px;
+  margin-bottom: 1rem;
+}
+
+.categoryCard h3 {
+  font-family: 'Playfair Display', serif;
+  font-size: 1.4rem;
+  margin-bottom: 0.5rem;
+  color: var(--text);
+}
+
+.categoryCard p {
+  font-size: 14px;
+  color: var(--text-muted);
+  line-height: 1.6;
+  margin-bottom: 1.25rem;
+}
+
+.categoryLink {
+  font-size: 14px;
+  font-weight: 500;
+  color: var(--ocean);
+}
+
+.howItWorks {
+  background: var(--sand);
+  padding: 5rem 0;
+}
+
+.steps {
+  display: flex;
+  align-items: center;
+  gap: 1rem;
+  flex-wrap: wrap;
+}
+
+.step {
+  flex: 1;
+  min-width: 200px;
+  background: white;
+  border-radius: var(--radius);
+  padding: 1.75rem;
+}
+
+.stepNum {
+  font-size: 11px;
+  font-weight: 500;
+  letter-spacing: 0.1em;
+  color: var(--ocean);
+  display: block;
+  margin-bottom: 0.75rem;
+}
+
+.step h4 {
+  font-family: 'Playfair Display', serif;
+  font-size: 1.1rem;
+  margin-bottom: 0.5rem;
+  color: var(--text);
+}
+
+.step p {
+  font-size: 13px;
+  color: var(--text-muted);
+  line-height: 1.6;
+}
+
+.stepArrow {
+  font-size: 20px;
+  color: var(--ocean);
+  font-weight: 300;
+  flex-shrink: 0;
+}
+
+.cta {
+  padding: 5rem 0;
+}
+
+.ctaBox {
+  background: var(--ocean-dark);
+  color: white;
+  border-radius: var(--radius);
+  padding: 3rem;
+  text-align: center;
+}
+
+.ctaBox h2 {
+  font-size: 2rem;
+  color: white;
+  margin-bottom: 0.75rem;
+}
+
+.ctaBox p {
+  font-size: 16px;
+  color: rgba(255,255,255,0.7);
+  max-width: 440px;
+  margin: 0 auto 2rem;
+  line-height: 1.7;
+}
+
+@media (max-width: 768px) {
+  .trustGrid {
+    grid-template-columns: 1fr;
+    gap: 1.5rem;
+  }
+
+  .categoryGrid {
+    grid-template-columns: 1fr;
+  }
+
+  .steps {
+    flex-direction: column;
+  }
+
+  .stepArrow {
+    transform: rotate(90deg);
+  }
+
+  .ctaBox {
+    padding: 2rem 1.25rem;
+  }
+}
